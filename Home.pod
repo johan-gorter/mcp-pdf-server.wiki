@@ -1,0 +1,3 @@
+# WIKI
+
+Welcome to the mcp-pdf-server wiki
